@@ -1,3 +1,6 @@
+.. Screenshots are commented out until the PNG files exist in docs/media/. To show one: delete the ".."
+   line above its figure and remove the 3-space indentation of the figure block.
+
 .. _Datasets 16S Lists:
 
 
@@ -17,10 +20,11 @@ again, use it in queries, edit it, and combine it with other lists.
 .. Screenshot placeholder: the 16S tab with the list dropdown (Load / Delete / Reset) and the
    "Manage my dataset lists" link above the table. Save as docs/media/Dataset_Lists_16S_Tab.png
 
-.. figure:: /media/Dataset_Lists_16S_Tab.png
-    :align: center
-    :scale: 50 %
-    :alt: Dataset lists on the 16S tab
+..
+   .. figure:: /media/Dataset_Lists_16S_Tab.png
+       :align: center
+       :scale: 50 %
+       :alt: Dataset lists on the 16S tab
 
 
 Creating a list
@@ -33,10 +37,11 @@ Creating a list
 .. Screenshot placeholder: the "Datasets Selection" page with the selected datasets and the Name field.
    Save as docs/media/Dataset_List_Store.png
 
-.. figure:: /media/Dataset_List_Store.png
-    :align: center
-    :scale: 50 %
-    :alt: Storing a new dataset list
+..
+   .. figure:: /media/Dataset_List_Store.png
+       :align: center
+       :scale: 50 %
+       :alt: Storing a new dataset list
 
 
 Loading a list
@@ -64,10 +69,11 @@ The page is also where you merge lists (see `Merging lists`_).
 .. Screenshot placeholder: the "My 16S dataset lists" page with a few lists, one of them marked
    "In use by a waiting or running job". Save as docs/media/Dataset_Lists_Page.png
 
-.. figure:: /media/Dataset_Lists_Page.png
-    :align: center
-    :scale: 50 %
-    :alt: My dataset lists page
+..
+   .. figure:: /media/Dataset_Lists_Page.png
+       :align: center
+       :scale: 50 %
+       :alt: My dataset lists page
 
 
 Editing a list
@@ -80,10 +86,11 @@ columns **Name**, **Accession**, **Project**, **Source**, **Target**, **Submitte
 .. Screenshot placeholder: an opened list with some datasets ticked, the "Rename list" field at the top
    and the "Remove selected from list" button below the table. Save as docs/media/Dataset_List_Detail.png
 
-.. figure:: /media/Dataset_List_Detail.png
-    :align: center
-    :scale: 50 %
-    :alt: An opened dataset list
+..
+   .. figure:: /media/Dataset_List_Detail.png
+       :align: center
+       :scale: 50 %
+       :alt: An opened dataset list
 
 **Remove datasets from the list**
 
@@ -126,10 +133,11 @@ left out.
 .. Screenshot placeholder: the "My 16S dataset lists" page with two lists ticked and a name entered under
    "Merge lists". Save as docs/media/Dataset_Lists_Merge.png
 
-.. figure:: /media/Dataset_Lists_Merge.png
-    :align: center
-    :scale: 50 %
-    :alt: Merging two dataset lists
+..
+   .. figure:: /media/Dataset_Lists_Merge.png
+       :align: center
+       :scale: 50 %
+       :alt: Merging two dataset lists
 
 
 Lists in the Advanced Search
@@ -165,10 +173,11 @@ delete the old list if you no longer need it.
 .. Screenshot placeholder: the advanced search with two lines, "My dataset list" = A and NOT "My dataset
    list" = B, and the filtered table below. Save as docs/media/Advanced_Search_Dataset_List.png
 
-.. figure:: /media/Advanced_Search_Dataset_List.png
-    :align: center
-    :scale: 50 %
-    :alt: Using dataset lists in the advanced search
+..
+   .. figure:: /media/Advanced_Search_Dataset_List.png
+       :align: center
+       :scale: 50 %
+       :alt: Using dataset lists in the advanced search
 
 
 Lists used by a job
